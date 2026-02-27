@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopee</title>
+    <meta charset="utf-8">
+
+    <style>
+        html,
+        body {
+            margin: 0;
+        }
+
+        .box {
+            width: calc(120px*2);
+            height: 120px;
+            background: rgb(166, 31, 233);
+        }
+
+        .box::after {
+            content: attr(data-title);
+        }
+
+        a::after {
+            content: "(" attr(href)")"
+                /* mục đích lớp giả này là để khi sai xót thì chỉ cần sửa 1 chỗ */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" data-title="comeback"></div>
+
+    <a href="https://btsworldtourofficial.com/">bts(https://btsworldtourofficial.com/)</a>
+
+    <h1>css functions</h1>
+    <!-- rgb giống rgba, chỉ là k có trong suốt
+        calc() là tính toán, có thể +-*/, có thể sdung px hoặc %
+        attr() là lấy thuộc tính
+    -->
+    <ul>
+        <li>var()</li>
+        <li>linear-gradient()</li>
+        <li>rgba()</li>
+        <li>rgb()</li>
+        <li>calc()</li>
+        <li>attr()</li>
+    </ul>
+    <!-- var là ở b12.css
+        linear-gradient + rgba ở b19-23.html-->
+</body>
+
+</html>

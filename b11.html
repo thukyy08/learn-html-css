@@ -1,0 +1,48 @@
+<!-- mức độ ưu tiên: 1000 inline
+                     100 #id
+                     10 .class
+                     1 tag 
+        nếu cùng 1 mức độ ưu tiên thì ưu tiên cái nào viết sau
+                    0 universal    
+-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopee</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="b11.css">
+
+    <style>
+        /* #heading-id.heading-class {
+            color: orange;
+        }   mẫu để hình dung equal specificity
+
+        #heading-id {
+            color: purple;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        .heading-class {
+            color: brown;
+        }  mẫu để hình dung mức độ ưu tiên */
+    </style>
+</head>
+
+<body>
+
+</body>
+<div>
+    <h1 id="heading-id" class="heading-class">prioruty?</h1>
+    <ol>
+        <li>internal, external?</li>
+        <li>inline - 1000</li>
+        <li>#d - 100</li>
+        <li>class - 10</li>
+        <li>tag - 1</li>
+        <li>equal specificity?</li>
+        <li>universal selector and inherited?</li>
+    </ol>

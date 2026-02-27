@@ -1,0 +1,19 @@
+/* h1 {
+    color: red;
+} */
+* {
+    color: aquamarine;
+}
+
+/* dấu *=html: làm đổi màu tất cả */
+
+li {
+    color: black;
+}
+
+/* dấu li làm đổi màu tất cả các thẻ li */
+li {
+    color: yellow !important;
+}
+
+/* !important là luôn ưu tiên nhất */

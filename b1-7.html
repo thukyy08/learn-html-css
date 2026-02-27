@@ -1,0 +1,64 @@
+<!--shift ! enter: mẫu sẵn 
+ ctl + s: lưu
+ ctl + /: comment
+ ctl + z: hoàn tác
+ 1.h1->h6 heading: tiêu đề ( nhỏ dần )
+ 2.p paragraph: đoạn văn
+ 3.img image: hình ảnh
+ img src="để dịa chỉ hình ảnh" alt="văn bản thay thế nếu link hình hư "
+ 4. a anchor: dùng để đưa tới web khác
+ <a href="địa chỉ web">tới trang nào link</a> 
+ 5. ul, li unordered list, list : danh sách ul là ds dài, li là trong từng cái ul
+ 6. table tạo bảng
+ 7. input lựa chọn/viết
+ <input type="text">: ô để nhập chữ trong web
+ <input type="checkbox">: ô để lựa chọn hình vuông
+ <input type="radio">: ô để lựa chọn hình tròn  
+ nếu input có name giống nhau thì nó sẽ là 1 nhóm 
+ 8. button: nút để nhấn
+ 9. div bao bọc ttin
+
+ -->
+<!DOCTYPE html> <!--phần bắt buộc -->
+<html>
+
+<head> <!--phần đầu-->
+    <title>Shopee</title> <!--shopee( tên trang web)-->
+    <meta charset="utf-8"> <!--phần hiện tiếng việt ở trang web-->
+</head>
+
+<body> <!--phần thân-->
+    <div>
+        <h1> Đạo diễn Bảo Nguyễn làm phim tài liệu về nhóm nhạc BTS</h1>
+        <button>Nhấn vào đây</button>
+        <p>Đạo diễn gốc Việt Bảo Nguyễn ghi lại quá trình nhóm nhạc Hàn Quốc
+            tái xuất sau bốn năm trong phim "BTS: The Return", sẽ phát sóng ngày 27/3. </p>
+        <img src="https://vcdn1-giaitri.vnecdn.net/2026/02/03/bts-1770087931-1770087945-8321-1770088060.png?w=500&h=300&q=100&dpr=1&fit=crop&s=pG0OJ-BfaBXB4KdUml2upg"
+            alt="bts">
+        <a href="https://vnexpress.net/dao-dien-bao-nguyen-lam-phim-tai-lieu-ve-nhom-nhac-bts-4905344.html">Đọc thêm</a>
+        <ul>
+            <li>Mục 1</li>
+            <li>Mục 2</li>
+            <li>Mục 3</li>
+            <li>Mục 4</li>
+        </ul>
+        <table>
+            <thead> <!--phần đầu bảng -->
+                <th>STT</th> <!--tiêu đề của bảng  -->
+                <th>tên</th>
+            </thead>
+            <tbody> <!--phần thân bảng -->
+                <tr> <!--dòng tương ứng-->
+                    <td>1</td>
+                    <td>KNJ</td>
+                </tr>
+                <tr> <!--dòng tương ứng-->
+                    <td>2</td>
+                    <td>KSJ</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

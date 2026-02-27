@@ -1,0 +1,58 @@
+<!-- lớp giả luôn có dấu : và tên 
+* hover: kích hoạt khi di chuột 
+* active: kích hoạt khi click 
+* first-child: phần tử đầu tiên
+* last-child: phần tử cuối cùng
+-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopee</title>
+    <meta charset="utf-8">
+
+    <style>
+        html,
+        body {
+            margin: 0;
+        }
+
+        .box {
+            width: 100%;
+            height: 120px;
+            background: rgb(166, 31, 233);
+        }
+
+        .box:active {
+            background-color: red;
+        }
+
+        h1:active {
+            color: green;
+        }
+
+        li:first-child {
+            color: blue;
+        }
+
+        li:last-child {
+            color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+
+    <h1> css pseudo-classes </h1>
+    <ul>
+        <li>:root</li>
+        <li>:hover</li>
+        <li>:active</li>
+        <li>:first-child</li>
+        <li>:last-child</li>
+
+    </ul>
+</body>
+
+</html>

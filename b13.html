@@ -1,0 +1,61 @@
+<!-- CSS UNITS: đơn vị điều chỉnh kích thước 
+ 100%=16px
+ 1. absolute units(chỉ học px): đơn vị tuyệt đối
+ 2. relative units: đơn vị tương đối
+    *%: vd50% sẽ phụ thuộc vào body( sẽ thay đổi kích thước theo đổi tượng bị thay đổi-ở đây là body)
+
+    *rem(sdung nhiều): rem h1 sẽ phụ thuộc vào font-size của thẻ html {}
+    vd: html{font-size: 40px;} h1{font-size: 1rem;} => h1 = 40px 
+
+    *em: em h1 sẽ phụ thuộc vào thẻ gần nhất chứa tính font-size (thứ tự tìm thẻ<div>,<body>,<html>)
+
+    *vw: chiều ngang web
+    *vh: chiều cao web    
+  -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Shopee</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="b13.css">
+
+    <style>
+        html {
+            font-size: 40px;
+        }
+
+        .box {
+            width: 99vw;
+            height: 50vh;
+            background-color: red;
+        }
+
+        h1 {
+            font-size: 1em;
+        }
+
+        /* px là cố định, không bị thay đổi bởi ảnh hưởng xung quanh */
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+
+    <div style="font-size: 30px;">
+        <h1> css units?</h1>
+    </div>
+</body>
+<style>
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    div:not(.bõ) {
+        padding: 16px;
+    }
+</style>
+
+</html>
